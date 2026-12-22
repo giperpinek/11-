@@ -1,0 +1,14 @@
+number = [10, 20, 30, 40, 50]
+
+target_number = int(input("Введите число для поиска: "))
+
+is_found = False
+
+for index in range(len(number)):
+    if number[index] == target_number:
+        print(f"Число {target_number} найдено на индексе: {index}")
+        is_found = True
+        break
+
+if not is_found:
+    print("Нет такого числа ")
