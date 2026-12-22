@@ -1,0 +1,10 @@
+word =  input("Введите слово: ")
+
+symbols_list = list(word.lower())
+
+reversed_list = symbols_list[::-1]
+
+if symbols_list == reversed_list:
+    print("Это палиндром")
+else:
+    print("Не палиндром")
